@@ -3,9 +3,10 @@
 a request to be successfull has to made with this 2 headers
 
 # Cookie
+(omitted for security reason)
 
- User-Agent
- User-Agent: "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36"
+# User-Agent
+User-Agent: "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36"
 
 ## Get the all inventory list
 https://www.cellartracker.com/classic/list.asp?Table=List
